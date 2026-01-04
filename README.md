@@ -340,14 +340,14 @@ To the extent possible under law, the contributors have waived all copyright and
 
 This list is inspired by the excellent UC Berkeley LLM Agents MOOC courses and the broader AI agent research community.
 
-**Maintained by**: [Your Name]  
+**Maintained by**: arvind  
 **Last Updated**: January 2026
 
 ---
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=your-repo/awesome-agents&type=Date)](https://star-history.com/#your-repo/awesome-agents&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=arvindcr4/awesome-agents&type=Date)](https://star-history.com/#arvindcr4/awesome-agents&Date)
 
 ---
 
