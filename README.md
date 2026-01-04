@@ -1,10 +1,10 @@
 # Awesome AI Agents
 
-A curated list of resources, courses, papers, frameworks, and tools for building and understanding AI Agents, LLM Agents, and Agentic AI systems.
+A curated list of resources from UC Berkeley's LLM Agents MOOC courses. All resources listed here are directly from course materials, slides, and supplemental readings.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> **AI Agents** are autonomous systems that can reason, plan, and act to accomplish goals. This list focuses on Large Language Model (LLM) based agents and their applications.
+> **AI Agents** are autonomous systems that can reason, plan, and act to accomplish goals. This list focuses on Large Language Model (LLM) based agents and their applications, curated from UC Berkeley's comprehensive MOOC courses.
 
 ---
 
@@ -14,10 +14,7 @@ A curated list of resources, courses, papers, frameworks, and tools for building
 - [Papers](#papers)
 - [Frameworks & Tools](#frameworks--tools)
 - [Benchmarks & Evaluation](#benchmarks--evaluation)
-- [Applications](#applications)
-- [Tutorials & Guides](#tutorials--guides)
 - [Communities](#communities)
-- [Books](#books)
 
 ---
 
@@ -52,14 +49,11 @@ A curated list of resources, courses, papers, frameworks, and tools for building
 - **Topics**: LLM foundations, Reasoning, Planning, Agentic frameworks, Code generation, Robotics, Web automation, Scientific discovery
 - **Guest Speakers**: Yann Dubois, Yangqing Jia, Jiantao Jiao, Weizhu Chen, Noam Brown, Sida Wang, James Zou, Clay Bavor, Oriol Vinyals, Peter Stone
 
-### Other Courses
-
-- [Stanford CS230: Deep Learning](https://cs230.stanford.edu/) - Includes agent-related lectures
-- [CMU 11-785: Introduction to Deep Learning](https://deeplearning.cs.cmu.edu/) - Covers agent architectures
-
 ---
 
 ## Papers
+
+All papers listed below are from course supplemental readings.
 
 ### Reasoning & Planning
 
@@ -178,153 +172,72 @@ A curated list of resources, courses, papers, frameworks, and tools for building
 
 ## Frameworks & Tools
 
+All frameworks and tools listed below were mentioned in the UC Berkeley courses.
+
 ### Agent Frameworks
 
-- **[AutoGen](https://github.com/microsoft/autogen)** - Multi-agent conversation framework (Microsoft)
-- **[LangChain](https://github.com/langchain-ai/langchain)** - Framework for building LLM applications
-- **[LangGraph](https://github.com/langchain-ai/langgraph)** - Stateful, multi-actor applications with LLMs
-- **[DSPy](https://github.com/stanfordnlp/dspy)** - Programming—not prompting—language models
-- **[CrewAI](https://github.com/joaomdmoura/crewAI)** - Framework for orchestrating role-playing, autonomous AI agents
-- **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** - Autonomous GPT-4 agent
-- **[BabyAGI](https://github.com/yoheinakajima/babyagi)** - Task-driven autonomous agent
-- **[AgentGPT](https://github.com/reworkd/AgentGPT)** - Assemble, configure, and deploy autonomous AI agents
-- **[OpenAgents](https://github.com/xlang-ai/OpenAgents)** - Open platform for AI software developers
-
-### Tool Use & Function Calling
-
-- **[Model Context Protocol (MCP)](https://modelcontextprotocol.io/)** - Protocol for connecting AI applications to data sources and tools
-- **[OpenAI Function Calling](https://platform.openai.com/docs/guides/function-calling)** - Function calling API
-- **[Anthropic Tool Use](https://docs.anthropic.com/claude/docs/tool-use)** - Claude's tool use capabilities
+- **[AutoGen](https://github.com/microsoft/autogen)** - Multi-agent conversation framework (Microsoft) - Featured in Fall 2024 Lecture 3
+- **[DSPy](https://github.com/stanfordnlp/dspy)** - Programming—not prompting—language models - Featured in Fall 2024 Lecture 5
+- **[LlamaIndex](https://www.llamaindex.ai/)** - Data framework for LLM applications - Featured in Fall 2024 Lecture 3 (Multimodal Knowledge Assistant)
 
 ### Code Generation & Verification
 
-- **[SWE-agent](https://github.com/princeton-nlp/SWE-agent)** - Agent for automated software engineering
-- **[Aider](https://github.com/paul-gauthier/aider)** - AI pair programmer in your terminal
-- **[Continue](https://github.com/continuedev/continue)** - Open-source autopilot for VS Code
-- **[Cursor](https://cursor.sh/)** - AI-powered code editor
-- **[Lean](https://leanprover.github.io/)** - Theorem prover and programming language
-- **[LeanDojo](https://github.com/lean-dojo/LeanDojo)** - Theorem proving with retrieval-augmented language models
+- **[SWE-agent](https://github.com/princeton-nlp/SWE-agent)** - Agent for automated software engineering - Paper in Fall 2024 Lecture 6
+- **[OpenHands](https://github.com/xlang-ai/OpenHands)** - Open platform for AI software developers - Paper in Fall 2024 Lecture 6
+- **[Lean](https://leanprover.github.io/)** - Theorem prover and programming language - Used in Spring 2025 mathematics lectures
+- **[LeanDojo](https://github.com/lean-dojo/LeanDojo)** - Theorem proving with retrieval-augmented language models - Paper in Spring 2025 Lecture 9
 
-### Web Automation
+### Enterprise & Workflow Tools
 
-- **[Browser-use](https://github.com/browser-use/browser-use)** - Browser automation with LLMs
-- **[Playwright](https://playwright.dev/)** - Browser automation framework
-- **[Selenium](https://www.selenium.dev/)** - Web browser automation
-
-### Evaluation & Testing
-
-- **[SWE-bench](https://www.swebench.com/)** - Benchmark for evaluating software engineering agents
-- **[AgentBench](https://github.com/THUDM/AgentBench)** - Comprehensive evaluation of LLM agents
-- **[AgentEval](https://github.com/ai-cli/AgentEval)** - Agent evaluation framework
+- **[WorkArena](https://github.com/ServiceNow/workarena)** - Benchmark for knowledge work agents - Paper in Fall 2024 Lecture 7
+- **[TapeAgents](https://rdi.berkeley.edu/llm-agents-mooc/assets/tapeagents.pdf)** - Holistic framework for agent development and optimization - Paper in Fall 2024 Lecture 7
 
 ---
 
 ## Benchmarks & Evaluation
 
+All benchmarks listed below were mentioned in the courses.
+
 ### Code Generation
 
-- **SWE-bench** - Software engineering benchmark
-- **SWE-bench Verified** - Verified code evaluation
-- **HumanEval** - Python function completion
-- **MBPP** - Mostly Basic Python Problems
+- **SWE-bench** - Software engineering benchmark - Mentioned in Fall 2024 Lecture 6
+- **SWE-bench Verified** - Verified code evaluation - Mentioned in Spring 2025
 
 ### Web Agents
 
-- **WebArena** - Realistic web environment
-- **VisualWebArena** - Visual web tasks
-- **Mind2Web** - Generalist web agent benchmark
-- **BrowseComp** - Browsing agent benchmark
+- **WebArena** - Realistic web environment - Paper in Spring 2025 Lecture 6
+- **VisualWebArena** - Visual web tasks - Mentioned in Spring 2025 Lecture 6
+- **Mind2Web** - Generalist web agent benchmark - Paper in Spring 2025 Lecture 6
+- **BrowseComp** - Browsing agent benchmark - Mentioned in Spring 2025
 
 ### Multimodal Agents
 
-- **OSWORLD** - Open-ended OS tasks
-- **AGUVIS** - GUI interaction tasks
+- **OSWORLD** - Open-ended OS tasks - Paper in Spring 2025 Lecture 7
+- **AGUVIS** - GUI interaction tasks - Paper in Spring 2025 Lecture 7
 
 ### Conversational Agents
 
-- **τ2-Bench** - Dual-control environment evaluation
-
-### Mathematics
-
-- **MATH** - Mathematical problem solving
-- **GSM8K** - Grade school math problems
-- **IMO Problems** - International Mathematical Olympiad
-
----
-
-## Applications
-
-### Code Generation
-
-- GitHub Copilot
-- Cursor
-- Continue
-- Aider
-- SWE-agent
-
-### Web Automation
-
-- Browser-use
-- WebShop agents
-- Mind2Web agents
-
-### Scientific Discovery
-
-- Paper2Agent
-- Virtual Lab agents
-- OpenScholar
+- **τ2-Bench** - Dual-control environment evaluation - Mentioned in Spring 2025
 
 ### Enterprise Workflows
 
-- WorkArena agents
-- TapeAgents
-- ServiceNow agents
-
-### Robotics
-
-- Project GR00T
-- Voyager (Minecraft)
-- Eureka (Robotics)
-
----
-
-## Tutorials & Guides
-
-### Getting Started
-
-- [LangChain Agents Tutorial](https://python.langchain.com/docs/modules/agents/)
-- [AutoGen Quickstart](https://microsoft.github.io/autogen/docs/Getting-Started/)
-- [Building AI Agents with LangGraph](https://langchain-ai.github.io/langgraph/)
-
-### Best Practices
-
-- [Agent Design Patterns](https://www.patterns.app/)
-- [Prompt Engineering Guide](https://www.promptingguide.ai/)
-- [LLM Agent Best Practices](https://www.anthropic.com/research)
+- **WorkArena** - Knowledge work tasks - Paper in Fall 2024 Lecture 7
 
 ---
 
 ## Communities
 
-- **[LLM Agents Discord](https://discord.gg/NWVpQ9rBvd)** - UC Berkeley LLM Agents community
-- **[LangChain Discord](https://discord.gg/langchain)** - LangChain community
-- **[AutoGen Discord](https://discord.gg/autogen)** - AutoGen community
-- **[r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/)** - Local LLM discussions
-- **[Hugging Face Agents](https://huggingface.co/agents)** - Hugging Face agent resources
-
----
-
-## Books
-
-- [Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu/) - Classic AI textbook
-- [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/) - RL fundamentals
-- [Patterns of Enterprise Application Architecture](https://martinfowler.com/books/eaa.html) - Software patterns
+- **[LLM Agents Discord](https://discord.gg/NWVpQ9rBvd)** - UC Berkeley LLM Agents community (Official course community)
 
 ---
 
 ## Contributing
 
-Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md) first.
+Contributions welcome! However, please note that this list focuses exclusively on resources from UC Berkeley's LLM Agents MOOC courses. If you'd like to add resources, they must be:
+
+1. From course slides or lectures
+2. From course supplemental readings
+3. Explicitly mentioned by instructors or guest speakers
 
 ---
 
@@ -338,7 +251,13 @@ To the extent possible under law, the contributors have waived all copyright and
 
 ## Acknowledgments
 
-This list is inspired by the excellent UC Berkeley LLM Agents MOOC courses and the broader AI agent research community.
+This list is curated exclusively from the excellent UC Berkeley LLM Agents MOOC courses:
+
+- Fall 2024: LLM Agents MOOC
+- Spring 2025: Advanced LLM Agents MOOC
+- Fall 2025: Agentic AI MOOC
+
+All credit goes to the course instructors, guest speakers, and the UC Berkeley team for creating these comprehensive educational resources.
 
 **Maintained by**: arvind  
 **Last Updated**: January 2026
